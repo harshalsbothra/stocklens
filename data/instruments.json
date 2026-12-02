@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T16:23:55.788Z",
+  "updatedAt": "2026-12-02T21:50:09.790Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3221,
+  "count": 3223,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -4092,7 +4092,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "BALKRISHNA"
     },
     {
@@ -10256,6 +10256,17 @@
       "nseSymbol": "FONEBOX"
     },
     {
+      "symbol": "FOODLINK",
+      "name": "Foodlink F&B Holdings (India) Limited",
+      "isin": "INE0PJD01021",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "FOODLINK"
+    },
+    {
       "symbol": "FOODSIN",
       "name": "Foods & Inns Limited",
       "isin": "INE976E01023",
@@ -12342,7 +12353,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "HARDWYN"
     },
     {
@@ -14288,8 +14299,8 @@
       "exchanges": [
         "NSE"
       ],
-      "assetType": "sme",
-      "series": "ST",
+      "assetType": "equity",
+      "series": "BE",
       "nseSymbol": "INFINIUM"
     },
     {
@@ -14916,7 +14927,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "JKSHAH"
     },
     {
@@ -27933,6 +27944,17 @@
       "nseSymbol": "RENUKA"
     },
     {
+      "symbol": "SHREESIDHI",
+      "name": "Shree Siddhivinayak Greentech Industries Limited",
+      "isin": "INE1NVJ01026",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "sme",
+      "series": "ST",
+      "nseSymbol": "SHREESIDHI"
+    },
+    {
       "symbol": "BALAJEE",
       "name": "Shree Tirupati Balajee Agro Trading Company Limited",
       "isin": "INE0S2G01011",
@@ -31328,7 +31350,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "TERAI"
     },
     {
