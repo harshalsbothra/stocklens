@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T11:05:39.030Z",
+  "updatedAt": "2026-12-09T11:48:50.161Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3226,
+  "count": 3228,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -3817,7 +3817,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "BNALTD"
     },
     {
@@ -20024,6 +20024,17 @@
       "nseSymbol": "MONOLITH"
     },
     {
+      "symbol": "MONOMARK",
+      "name": "Monomark Engineering (India) Limited",
+      "isin": "INE1WHW01011",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BE",
+      "nseSymbol": "MONOMARK"
+    },
+    {
       "symbol": "MONTECARLO",
       "name": "Monte Carlo Fashions Limited",
       "isin": "INE950M01013",
@@ -24761,7 +24772,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "RCDL"
     },
     {
@@ -30461,6 +30472,17 @@
       "assetType": "equity",
       "series": "BE",
       "nseSymbol": "SWANDEF"
+    },
+    {
+      "symbol": "SWARA",
+      "name": "Swara Baby Products Limited",
+      "isin": "INE1CDT01026",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "SWARA"
     },
     {
       "symbol": "SWARAJENG",
