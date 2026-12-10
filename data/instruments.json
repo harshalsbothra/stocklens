@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T11:48:50.161Z",
+  "updatedAt": "2026-12-10T14:41:42.415Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3228,
+  "count": 3229,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -154,7 +154,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "A2ZINFRA"
     },
     {
@@ -429,7 +429,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "ABHAPOWER"
     },
     {
@@ -2464,7 +2464,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "AQYLON"
     },
     {
@@ -7139,7 +7139,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "CRESTO"
     },
     {
@@ -8261,7 +8261,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "DIGIKORE"
     },
     {
@@ -8503,7 +8503,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "DOLLEX"
     },
     {
@@ -9363,6 +9363,17 @@
       "assetType": "sme",
       "series": "SM",
       "nseSymbol": "ENCOMPAS"
+    },
+    {
+      "symbol": "ENCUBE",
+      "name": "Encube Ethicals Limited",
+      "isin": "INE302V01026",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "ENCUBE"
     },
     {
       "symbol": "ENDURANCE",
@@ -12298,7 +12309,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "HALDER"
     },
     {
@@ -13928,17 +13939,6 @@
       "assetType": "sme",
       "series": "SM",
       "nseSymbol": "IEML"
-    },
-    {
-      "symbol": "IEML-RE1",
-      "name": "Indian Emulsifiers Limited-RE",
-      "isin": "INE0RRU20024",
-      "exchanges": [
-        "NSE"
-      ],
-      "assetType": "sme",
-      "series": "ST",
-      "nseSymbol": "IEML-RE1"
     },
     {
       "symbol": "IEX",
@@ -15862,7 +15862,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "KMSUGAR"
     },
     {
@@ -16176,7 +16176,7 @@
     {
       "symbol": "KAPSTON",
       "name": "Kapston Services Limited",
-      "isin": "INE542Z01028",
+      "isin": "INE542Z01036",
       "exchanges": [
         "NSE"
       ],
@@ -22242,7 +22242,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "ORTINGLOBE"
     },
     {
@@ -26087,7 +26087,7 @@
     {
       "symbol": "SPAL",
       "name": "S. P. Apparels Limited",
-      "isin": "INE212I01016",
+      "isin": "INE212I01024",
       "exchanges": [
         "NSE"
       ],
@@ -28162,6 +28162,17 @@
       "assetType": "sme",
       "series": "SM",
       "nseSymbol": "SHRIKANHA"
+    },
+    {
+      "symbol": "SKCIL",
+      "name": "Shri Keshav Cements and Infra Limited",
+      "isin": "INE260E01014",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "SKCIL"
     },
     {
       "symbol": "SHRIKRISH",
@@ -32065,7 +32076,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "TOKYOPLAST"
     },
     {
@@ -32472,7 +32483,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "TRU"
     },
     {
