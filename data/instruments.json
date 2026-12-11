@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T14:41:42.415Z",
+  "updatedAt": "2026-12-11T15:31:31.045Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3229,
+  "count": 3232,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -5394,17 +5394,6 @@
       "nseSymbol": "BONLON"
     },
     {
-      "symbol": "BONLON-RE",
-      "name": "Bonlon Industries Limited-RE",
-      "isin": "INE0B9A20018",
-      "exchanges": [
-        "NSE"
-      ],
-      "assetType": "equity",
-      "series": "BE",
-      "nseSymbol": "BONLON-RE"
-    },
-    {
       "symbol": "BORANA",
       "name": "Borana Weaves Limited",
       "isin": "INE16SF01016",
@@ -7084,7 +7073,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "CREDENT"
     },
     {
@@ -12694,7 +12683,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "HEGRAPHITE"
     },
     {
@@ -13092,17 +13081,6 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "HINDZINC"
-    },
-    {
-      "symbol": "HINDWAREAP",
-      "name": "Hindware Home Innovation Limited",
-      "isin": "INE05AN01011",
-      "exchanges": [
-        "NSE"
-      ],
-      "assetType": "equity",
-      "series": "EQ",
-      "nseSymbol": "HINDWAREAP"
     },
     {
       "symbol": "HIRECT",
@@ -14577,6 +14555,17 @@
       "assetType": "sme",
       "series": "SM",
       "nseSymbol": "IPSL"
+    },
+    {
+      "symbol": "INTEGRIS",
+      "name": "Integris Medtech Limited",
+      "isin": "INE05GT01023",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "INTEGRIS"
     },
     {
       "symbol": "INTEGRITY",
@@ -18205,7 +18194,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "MADHURKNIT"
     },
     {
@@ -19657,7 +19646,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "MLKFOOD"
     },
     {
@@ -21263,7 +21252,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "NINSYS"
     },
     {
@@ -25168,7 +25157,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "RAYMOND"
     },
     {
@@ -27889,6 +27878,17 @@
       "nseSymbol": "SAPPL"
     },
     {
+      "symbol": "SBTAPES",
+      "name": "Shree Balajee Tapes and Packaging Limited",
+      "isin": "INE2HP701016",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "sme",
+      "series": "ST",
+      "nseSymbol": "SBTAPES"
+    },
+    {
       "symbol": "SHREECEM",
       "name": "SHREE CEMENT LIMITED",
       "isin": "INE070A01015",
@@ -28402,7 +28402,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "SIGMAADV"
     },
     {
@@ -28613,6 +28613,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "SINGERIND"
+    },
+    {
+      "symbol": "SINGLON",
+      "name": "Singlon Limited",
+      "isin": "INE01ZJ01015",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "sme",
+      "series": "ST",
+      "nseSymbol": "SINGLON"
     },
     {
       "symbol": "SINTERCOM",
@@ -30331,17 +30342,6 @@
       "nseSymbol": "SURANAT&P"
     },
     {
-      "symbol": "SURANI",
-      "name": "Surani Steel Tubes Limited",
-      "isin": "INE01ZJ01015",
-      "exchanges": [
-        "NSE"
-      ],
-      "assetType": "sme",
-      "series": "ST",
-      "nseSymbol": "SURANI"
-    },
-    {
       "symbol": "SBGLP",
       "name": "Suratwwala Business Group Limited",
       "isin": "INE05ST01028",
@@ -31904,6 +31904,17 @@
       "nseSymbol": "THYROCARE"
     },
     {
+      "symbol": "TIERAMET",
+      "name": "Tieramet Limited",
+      "isin": "INE2S5801018",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BE",
+      "nseSymbol": "TIERAMET"
+    },
+    {
       "symbol": "TIGERLOGS",
       "name": "Tiger Logistics (India) Limited",
       "isin": "INE906O01029",
@@ -32067,6 +32078,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "TITAN"
+    },
+    {
+      "symbol": "TMCINDIA",
+      "name": "TMC Transformers (India) Limited",
+      "isin": "INE1EKW01013",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "TMCINDIA"
     },
     {
       "symbol": "TOKYOPLAST",
@@ -32309,6 +32331,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "TRAVELFOOD"
+    },
+    {
+      "symbol": "TRAVELPLUS",
+      "name": "Travelstack Tech Limited",
+      "isin": "INE077301021",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "TRAVELPLUS"
     },
     {
       "symbol": "TREEHOUSE",
@@ -34771,7 +34804,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "ST",
+      "series": "SM",
       "nseSymbol": "WATRANA"
     },
     {
