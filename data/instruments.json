@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13T13:42:30.997Z",
+  "updatedAt": "2026-12-14T14:40:15.540Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3232,
+  "count": 3248,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -209,7 +209,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "ST",
+      "series": "SM",
       "nseSymbol": "AARADHYA"
     },
     {
@@ -594,7 +594,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "ACSTECH"
     },
     {
@@ -1386,7 +1386,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "AKI"
     },
     {
@@ -2585,7 +2585,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "ARIES"
     },
     {
@@ -4844,6 +4844,17 @@
       "nseSymbol": "BHARATWIRE"
     },
     {
+      "symbol": "BGLOBAL",
+      "name": "Bharatiya Global Infomedia Limited",
+      "isin": "INE224M01013",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BZ",
+      "nseSymbol": "BGLOBAL"
+    },
+    {
       "symbol": "BHARTIARTL",
       "name": "Bharti Airtel Limited",
       "isin": "INE397D01024",
@@ -5038,7 +5049,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "BIRLAPREC"
     },
     {
@@ -5159,7 +5170,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "BLUECHIP"
     },
     {
@@ -5665,7 +5676,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "BURNPUR"
     },
     {
@@ -6241,6 +6252,17 @@
       "nseSymbol": "CERA"
     },
     {
+      "symbol": "CEREBRAINT",
+      "name": "Cerebra Integrated Technologies Limited",
+      "isin": "INE345B01019",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BZ",
+      "nseSymbol": "CEREBRAINT"
+    },
+    {
       "symbol": "CESC",
       "name": "CESC Limited",
       "isin": "INE486A01021",
@@ -6613,6 +6635,17 @@
       "assetType": "sme",
       "series": "SM",
       "nseSymbol": "CSSL"
+    },
+    {
+      "symbol": "CMICABLES",
+      "name": "CMI Limited",
+      "isin": "INE981B01011",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BZ",
+      "nseSymbol": "CMICABLES"
     },
     {
       "symbol": "CMRGREEN",
@@ -7282,7 +7315,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "ST",
+      "series": "SM",
       "nseSymbol": "CURIS"
     },
     {
@@ -7304,7 +7337,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "CYBERMEDIA"
     },
     {
@@ -8283,7 +8316,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "DIGJAMLMTD"
     },
     {
@@ -8914,6 +8947,17 @@
       "nseSymbol": "EDELWEISS"
     },
     {
+      "symbol": "EDUCOMP",
+      "name": "Educomp Solutions Limited",
+      "isin": "INE216H01027",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BZ",
+      "nseSymbol": "EDUCOMP"
+    },
+    {
       "symbol": "EFCIL",
       "name": "EFC (I) Limited",
       "isin": "INE886D01026",
@@ -9438,7 +9482,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "ENNATURE"
     },
     {
@@ -11286,7 +11330,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "GICL"
     },
     {
@@ -12212,6 +12256,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "GUJTHEM"
+    },
+    {
+      "symbol": "GUJVICTORY",
+      "name": "Gujarat Victory Forgings Limited",
+      "isin": "INE2CH301028",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "GUJVICTORY"
     },
     {
       "symbol": "GULFOILLUB",
@@ -13442,7 +13497,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "ICDSLTD"
     },
     {
@@ -15070,7 +15125,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "ST",
+      "series": "SM",
       "nseSymbol": "JAINIK"
     },
     {
@@ -16137,7 +16192,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "KANORICHEM"
     },
     {
@@ -16170,7 +16225,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "KAPSTON"
     },
     {
@@ -17424,7 +17479,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "LANCORHOL"
     },
     {
@@ -17470,6 +17525,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "LT"
+    },
+    {
+      "symbol": "LASA",
+      "name": "Lasa Supergenerics Limited",
+      "isin": "INE670X01014",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BE",
+      "nseSymbol": "LASA"
     },
     {
       "symbol": "LASERPOWER",
@@ -18634,7 +18700,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "MANAKSTEEL"
     },
     {
@@ -19525,7 +19591,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "MENNPIS"
     },
     {
@@ -19866,7 +19932,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "MODISONLTD"
     },
     {
@@ -20495,6 +20561,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "NDGL"
+    },
+    {
+      "symbol": "NAGAFERT",
+      "name": "Nagarjuna Fertilizers and Chemicals Limited",
+      "isin": "INE454M01024",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BZ",
+      "nseSymbol": "NAGAFERT"
     },
     {
       "symbol": "NAGREEKCAP",
@@ -22022,7 +22099,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "ORCHASP"
     },
     {
@@ -22924,7 +23001,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "ST",
+      "series": "SM",
       "nseSymbol": "PENTAGON"
     },
     {
@@ -24853,6 +24930,17 @@
       "nseSymbol": "RAJSREESUG"
     },
     {
+      "symbol": "RAJVIR",
+      "name": "Rajvir Industries Limited",
+      "isin": "INE011H01014",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BZ",
+      "nseSymbol": "RAJVIR"
+    },
+    {
       "symbol": "RALLIS",
       "name": "Rallis India Limited",
       "isin": "INE613A01020",
@@ -25212,7 +25300,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "RBZJEWEL"
     },
     {
@@ -26437,6 +26525,17 @@
       "nseSymbol": "SAKUMA"
     },
     {
+      "symbol": "SECL",
+      "name": "Salasar Exteriors and Contour Limited",
+      "isin": "INE00Y701026",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "sme",
+      "series": "SZ",
+      "nseSymbol": "SECL"
+    },
+    {
       "symbol": "SALASAR",
       "name": "Salasar Techno Engineering Limited",
       "isin": "INE170V01027",
@@ -27097,6 +27196,17 @@
       "nseSymbol": "SEJALLTD"
     },
     {
+      "symbol": "SELMC",
+      "name": "SEL Manufacturing Company Limited",
+      "isin": "INE105I01020",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BE",
+      "nseSymbol": "SELMC"
+    },
+    {
       "symbol": "SELLOWRAP",
       "name": "Sellowrap Industries Limited",
       "isin": "INE0IJF01013",
@@ -27269,7 +27379,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "SGLRES"
     },
     {
@@ -28109,6 +28219,17 @@
       "nseSymbol": "SHREYANIND"
     },
     {
+      "symbol": "SFABTECH",
+      "name": "Shreyas Fabtech Limited",
+      "isin": "INE0QB701013",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "sme",
+      "series": "ST",
+      "nseSymbol": "SFABTECH"
+    },
+    {
       "symbol": "SHRIAHIMSA",
       "name": "Shri Ahimsa Naturals Limited",
       "isin": "INE0DM401012",
@@ -28714,6 +28835,17 @@
       "nseSymbol": "SKFINDIA"
     },
     {
+      "symbol": "SKIL",
+      "name": "SKIL Infrastructure Limited",
+      "isin": "INE429F01012",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BZ",
+      "nseSymbol": "SKIL"
+    },
+    {
       "symbol": "SKIPPER",
       "name": "Skipper Limited",
       "isin": "INE439E01022",
@@ -29315,7 +29447,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "SREEL"
     },
     {
@@ -29359,7 +29491,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "SRIKPRIND"
     },
     {
@@ -30837,6 +30969,17 @@
       "nseSymbol": "TANAA"
     },
     {
+      "symbol": "TANFACIND",
+      "name": "Tanfac Industries Limited",
+      "isin": "INE639B01023",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "TANFACIND"
+    },
+    {
       "symbol": "TANKUP",
       "name": "Tankup Engineers Limited",
       "isin": "INE0Z7N01017",
@@ -32153,7 +32296,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "TOTAL"
     },
     {
@@ -33059,6 +33202,17 @@
       "nseSymbol": "UNITDSPR"
     },
     {
+      "symbol": "UNIVAFOODS",
+      "name": "Univa Foods Limited",
+      "isin": "INE275F01019",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BE",
+      "nseSymbol": "UNIVAFOODS"
+    },
+    {
       "symbol": "UNIVASTU",
       "name": "Univastu India Limited",
       "isin": "INE562X01013",
@@ -33462,7 +33616,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "VALIANTLAB"
     },
     {
@@ -33902,7 +34056,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "ST",
+      "series": "SM",
       "nseSymbol": "VERTEXPLUS"
     },
     {
@@ -34775,6 +34929,17 @@
       "nseSymbol": "WANBURY"
     },
     {
+      "symbol": "WARDINMOBI",
+      "name": "Wardwizard Innovations & Mobility Limited",
+      "isin": "INE945P01024",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BZ",
+      "nseSymbol": "WARDINMOBI"
+    },
+    {
       "symbol": "WATERBASE",
       "name": "Waterbase Limited",
       "isin": "INE054C01015",
@@ -35290,6 +35455,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "YOGI"
+    },
+    {
+      "symbol": "YOGIRAJ",
+      "name": "Yogiraj Powertech Limited",
+      "isin": "INE22RC01013",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "sme",
+      "series": "ST",
+      "nseSymbol": "YOGIRAJ"
     },
     {
       "symbol": "YUDIZ",
