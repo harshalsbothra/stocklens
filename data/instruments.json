@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15T19:43:35.903Z",
+  "updatedAt": "2026-12-16T11:50:46.721Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3237,
+  "count": 3241,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -805,6 +805,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "ABSLAMC"
+    },
+    {
+      "symbol": "ACOL",
+      "name": "Aditya Creative Ornaments Limited",
+      "isin": "INE1V0J01013",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "sme",
+      "series": "ST",
+      "nseSymbol": "ACOL"
     },
     {
       "symbol": "CPPLUS",
@@ -2543,6 +2554,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "ARCL"
+    },
+    {
+      "symbol": "ARCOTECH",
+      "name": "Arcotech Limited",
+      "isin": "INE574I01035",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BE",
+      "nseSymbol": "ARCOTECH"
     },
     {
       "symbol": "ARDEE",
@@ -5159,7 +5181,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "BLUECHIP"
     },
     {
@@ -13752,6 +13774,17 @@
       "assetType": "equity",
       "series": "BZ",
       "nseSymbol": "IMPEXFERRO"
+    },
+    {
+      "symbol": "INCRDFIN",
+      "name": "InCred Holdings Limited",
+      "isin": "INE732W01014",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "INCRDFIN"
     },
     {
       "symbol": "INCREDIBLE",
@@ -28028,7 +28061,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "ST",
+      "series": "SM",
       "nseSymbol": "SHREESIDHI"
     },
     {
@@ -33693,7 +33726,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "VCL"
     },
     {
@@ -33937,6 +33970,17 @@
       "assetType": "sme",
       "series": "SM",
       "nseSymbol": "VERITAAS"
+    },
+    {
+      "symbol": "VERITASFIN",
+      "name": "Veritas Finance Limited",
+      "isin": "INE448U01011",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "VERITASFIN"
     },
     {
       "symbol": "VERTEXPLUS",
