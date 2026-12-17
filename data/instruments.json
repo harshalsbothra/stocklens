@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T11:50:46.721Z",
+  "updatedAt": "2026-12-17T06:19:07.826Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3241,
+  "count": 3244,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -4961,7 +4961,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "BI"
     },
     {
@@ -5742,7 +5742,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "C2C"
     },
     {
@@ -17087,6 +17087,17 @@
       "nseSymbol": "KRISHNADEF"
     },
     {
+      "symbol": "KRISHNAGVK",
+      "name": "KRISHNA GVK LUXURY HOTELS LIMITED",
+      "isin": "INE586B01026",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "KRISHNAGVK"
+    },
+    {
       "symbol": "KIMS",
       "name": "Krishna Institute of Medical Sciences Limited",
       "isin": "INE967H01025",
@@ -17415,6 +17426,17 @@
       "assetType": "sme",
       "series": "SM",
       "nseSymbol": "LAKSHYA"
+    },
+    {
+      "symbol": "LALBABA",
+      "name": "Lalbaba Engineering Limited",
+      "isin": "INE1EEP01028",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "LALBABA"
     },
     {
       "symbol": "LALITHAA",
@@ -28116,7 +28138,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "SHETHJI"
     },
     {
@@ -28965,6 +28987,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "SOBHA"
+    },
+    {
+      "symbol": "FIBE",
+      "name": "Social Worth Technologies Limited",
+      "isin": "INE563X01029",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "FIBE"
     },
     {
       "symbol": "SOFTTECH",
@@ -30802,17 +30835,6 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "TAINWALCHM"
-    },
-    {
-      "symbol": "TAJGVK",
-      "name": "Taj GVK Hotels & Resorts Limited",
-      "isin": "INE586B01026",
-      "exchanges": [
-        "NSE"
-      ],
-      "assetType": "equity",
-      "series": "EQ",
-      "nseSymbol": "TAJGVK"
     },
     {
       "symbol": "TAKE",
@@ -35191,6 +35213,17 @@
       "assetType": "sme",
       "series": "SM",
       "nseSymbol": "WOMANCART"
+    },
+    {
+      "symbol": "WCART-RE",
+      "name": "Womancart Ltd-RE",
+      "isin": "INE0Q9620016",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "sme",
+      "series": "ST",
+      "nseSymbol": "WCART-RE"
     },
     {
       "symbol": "WEL",
