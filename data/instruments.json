@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T06:19:07.826Z",
+  "updatedAt": "2026-12-18T05:42:55.554Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3244,
+  "count": 3246,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -1298,7 +1298,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "ST",
+      "series": "SM",
       "nseSymbol": "AIRPRO"
     },
     {
@@ -3324,6 +3324,17 @@
       "assetType": "sme",
       "series": "SM",
       "nseSymbol": "ATMASTCO"
+    },
+    {
+      "symbol": "ATOMBERG",
+      "name": "Atomberg Technologies Limited",
+      "isin": "INE0PF101013",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "ATOMBERG"
     },
     {
       "symbol": "ATULAUTO",
@@ -22081,6 +22092,17 @@
       "nseSymbol": "OFSS"
     },
     {
+      "symbol": "PRISMOYO",
+      "name": "Oravel Stays Limited",
+      "isin": "INE561T01021",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "PRISMOYO"
+    },
+    {
       "symbol": "ORBTEXP",
       "name": "Orbit Exports Limited",
       "isin": "INE231G01010",
@@ -31339,7 +31361,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "TECHD"
     },
     {
@@ -31438,7 +31460,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "TEJA"
     },
     {
