@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T06:22:11.175Z",
+  "updatedAt": "2026-12-24T06:31:16.817Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3249,
+  "count": 3254,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -2435,6 +2435,17 @@
       "nseSymbol": "APOORVA"
     },
     {
+      "symbol": "APPLCONTNR",
+      "name": "APPL Containers Limited",
+      "isin": "INE1HT701013",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "APPLCONTNR"
+    },
+    {
       "symbol": "APRAMEYA",
       "name": "Aprameya Engineering Limited",
       "isin": "INE0LQG01010",
@@ -3404,7 +3415,7 @@
     },
     {
       "symbol": "AUROIMPEX",
-      "name": "Auro Impex  & Chemicals Limited",
+      "name": "Auro Impex & Power Limited",
       "isin": "INE0NUL01018",
       "exchanges": [
         "NSE"
@@ -4972,7 +4983,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "BILVYAPAR"
     },
     {
@@ -6019,6 +6030,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "CPEDU"
+    },
+    {
+      "symbol": "CARLINDIA",
+      "name": "Carlsberg India Limited",
+      "isin": "INE2PJK01022",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "CARLINDIA"
     },
     {
       "symbol": "CARRARO",
@@ -8910,7 +8932,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "EBIX"
     },
     {
@@ -12188,7 +12210,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "GLFL"
     },
     {
@@ -12476,6 +12498,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "HARIOMPIPE"
+    },
+    {
+      "symbol": "HARITIND",
+      "name": "Harit Industries Limited",
+      "isin": "INE1OFO01027",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "sme",
+      "series": "ST",
+      "nseSymbol": "HARITIND"
     },
     {
       "symbol": "HRYNSHP",
@@ -13312,6 +13345,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "HORIZONIND"
+    },
+    {
+      "symbol": "HOTELPOLO",
+      "name": "Hotel Polo Towers Limited",
+      "isin": "INE2HMM01011",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "HOTELPOLO"
     },
     {
       "symbol": "HUDCO",
@@ -19393,7 +19437,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "MBLINFRA"
     },
     {
@@ -19833,7 +19877,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "MIRZAINT"
     },
     {
@@ -32857,7 +32901,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "TICL"
     },
     {
@@ -32969,6 +33013,17 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "UEL"
+    },
+    {
+      "symbol": "UJINPHARMA",
+      "name": "Ujin Pharma Limited",
+      "isin": "INE2J9C01014",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "UJINPHARMA"
     },
     {
       "symbol": "UJJIVANSFB",
