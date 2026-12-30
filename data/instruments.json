@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T07:30:49.387Z",
+  "updatedAt": "2026-12-30T06:57:27.154Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3258,
+  "count": 3261,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -17175,6 +17175,17 @@
       "nseSymbol": "KRISHIVAL"
     },
     {
+      "symbol": "KBUILD",
+      "name": "Krishna Buildspace Limited",
+      "isin": "INE1L6W01015",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "BE",
+      "nseSymbol": "KBUILD"
+    },
+    {
       "symbol": "KRISHNADEF",
       "name": "Krishna Defence And Allied Industries Limited",
       "isin": "INE0J5601015",
@@ -19668,7 +19679,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "MEHTAHITEC"
     },
     {
@@ -26448,6 +26459,17 @@
       "nseSymbol": "SAGCEM"
     },
     {
+      "symbol": "SDE",
+      "name": "Sagar Defence Engineering Limited",
+      "isin": "INE0H1W01021",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "SDE"
+    },
+    {
       "symbol": "SAGARDEEP",
       "name": "Sagardeep Alloys Limited",
       "isin": "INE976T01013",
@@ -30430,6 +30452,17 @@
       "nseSymbol": "SUPRAJIT"
     },
     {
+      "symbol": "SUPREET",
+      "name": "Supreet Chemicals Limited",
+      "isin": "INE0LDS01021",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "SUPREET"
+    },
+    {
       "symbol": "SUPREMEENG",
       "name": "Supreme Engineering Limited",
       "isin": "INE319Z01021",
@@ -31376,7 +31409,7 @@
       "nseSymbol": "TCC"
     },
     {
-      "symbol": "TCIEXP",
+      "symbol": "TCIEXG",
       "name": "TCI Express Limited",
       "isin": "INE586V01016",
       "exchanges": [
@@ -31384,7 +31417,7 @@
       ],
       "assetType": "equity",
       "series": "EQ",
-      "nseSymbol": "TCIEXP"
+      "nseSymbol": "TCIEXG"
     },
     {
       "symbol": "TCIFINANCE",
