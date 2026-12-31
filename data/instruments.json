@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T06:57:27.154Z",
+  "updatedAt": "2026-12-31T07:00:03.650Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3261,
+  "count": 3262,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -814,7 +814,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "ST",
+      "series": "SM",
       "nseSymbol": "ACOL"
     },
     {
@@ -2530,7 +2530,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "ARCIIL"
     },
     {
@@ -21175,7 +21175,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "CBAZAAR"
     },
     {
@@ -26554,7 +26554,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BE",
       "nseSymbol": "SAICAPI"
     },
     {
@@ -32355,6 +32355,17 @@
       "nseSymbol": "TITAN"
     },
     {
+      "symbol": "TITANSEC",
+      "name": "Titan Securities Limited",
+      "isin": "INE090D01017",
+      "exchanges": [
+        "NSE"
+      ],
+      "assetType": "equity",
+      "series": "EQ",
+      "nseSymbol": "TITANSEC"
+    },
+    {
       "symbol": "TMCINDIA",
       "name": "TMC Transformers (India) Limited",
       "isin": "INE1EKW01013",
@@ -35387,7 +35398,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "ST",
       "nseSymbol": "WOL3D"
     },
     {
