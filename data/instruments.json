@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T07:00:03.650Z",
+  "updatedAt": "2027-01-01T07:25:27.314Z",
   "source": "NSE/BSE exchange security masters",
-  "count": 3262,
+  "count": 3261,
   "items": [
     {
       "symbol": "20MICRONS",
@@ -5843,17 +5843,6 @@
       "assetType": "equity",
       "series": "EQ",
       "nseSymbol": "CAMLINFINE"
-    },
-    {
-      "symbol": "CAMLIN-RE1",
-      "name": "Camlin Fine Sciences Limited-RE",
-      "isin": "INE052I20024",
-      "exchanges": [
-        "NSE"
-      ],
-      "assetType": "equity",
-      "series": "BE",
-      "nseSymbol": "CAMLIN-RE1"
     },
     {
       "symbol": "CAMPUS",
@@ -12760,7 +12749,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "EQ",
+      "series": "BZ",
       "nseSymbol": "HEADSUP"
     },
     {
@@ -23914,7 +23903,7 @@
         "NSE"
       ],
       "assetType": "sme",
-      "series": "SM",
+      "series": "SZ",
       "nseSymbol": "PRECISION"
     },
     {
@@ -34287,7 +34276,7 @@
         "NSE"
       ],
       "assetType": "equity",
-      "series": "BE",
+      "series": "EQ",
       "nseSymbol": "VHLTD"
     },
     {
